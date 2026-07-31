@@ -1,0 +1,190 @@
+html {
+  height: 100%;
+  width: 100%;
+  background-color: #ff006f
+}
+body{
+  width: 500px;
+  margin: 100px;
+  padding: 100px;
+}
+
+#div_goku_ssj{
+  background-color:#fbff0a;
+  border: solid 10px #000000;
+  border-radius: 25% 25% 8% 8%;
+  box-shadow:
+   0 10px 10px rgb(23, 22, 22,0.08), 
+   0 20px 20px rgb(18, 17, 17,0.08), 
+   0 40px 40px rgb(3, 2, 2,0.08), 
+   0 80px 80px rgb(3, 2, 2,0.08);
+  
+}
+
+#div_lore_vegeta{
+  background-color:#1aa7ff;
+  border: solid 10px #000000;
+  border-radius: 25% 25% 8% 8%;
+  box-shadow:
+   0 10px 10px rgb(0, 0, 0,0.08), 
+   0 20px 20px rgb(0, 0, 0,0.08), 
+   0 40px 40px rgb(0, 0, 0,0.08), 
+   0 80px 80px rgb(0, 0, 0,0.08);
+}
+
+#div_Frezza_lore{
+ background-color: rebeccapurple;
+ border: solid 10px #000000;
+ border-radius: 20% 20% 8% 8%;
+ text-align: center;
+ box-shadow:
+   0 10px 10px rgb(0, 0, 0,0.08), 
+   0 20px 20px rgb(0, 0, 0,0.08), 
+   0 40px 40px rgb(0, 0, 0,0.08), 
+   0 80px 80px rgb(0, 0, 0,0.08);
+}
+#imagem {
+
+}
+/*-----------------------------------------------------------------------------------*/
+#h1_lore_goku{
+  color: white;
+  background-color: #d7a31d;
+  border-radius: 50%;
+  font-family: 'Lato', sans-serif;
+  font-size: 50px;
+  text-align: center
+}
+#h1_principe_sayajins{
+  color: white;
+  background-color: #5d5df9;
+  border-radius: 50%;
+  font-family: 'Lato', sans-serif;
+  font-size: 50px;
+  text-align: center
+}
+#h1_imperador_universo{
+  background-color: #2e0656;
+  color : white;
+  border-radius: 50%;
+  font-family: 'Lato', sans-serif;
+  font-size: 50px;
+}
+/*-----------------------------------------------------------------------------------*/
+/*P do goku*/
+
+#p_começo_historia{
+color: white;
+background-color: #f7d61d;
+font-family: 'Lato', sans-serif;
+  font-size: 20px;
+}
+#p_familia_bommenino{
+  color: white;
+  background-color: #f7d61d;
+   font-family: 'Lato', sans-serif;
+  font-size: 20px;
+}
+#p_Transformação_contraFrezza{
+  color: white;
+  background-color: #f7d61d;
+   font-family: 'Lato', sans-serif;
+  font-size: 20px;
+}
+
+/*P do Vegeta*/ 
+
+#p_Vegeta_conquistadordeplanetas{
+  color: white;
+  background-color:#018adf;
+  font-family: 'Lato', sans-serif;
+  font-size: 20px;
+}
+#p_Viagem_àterra{
+  color: white;
+  background-color: #018adf;
+   font-family: 'Lato', sans-serif;
+   font-size: 20px;
+}
+#p_Desejo_imortalidade{
+  color: white;
+  background-color: #018adf;
+   font-family: 'Lato', sans-serif;
+   font-size: 20px;
+}
+
+/*P do Frezza*/ 
+
+#p_Imperador_universo{
+background-color: #6b0dc9;
+color : #ffffff;
+font-family: 'Lato', sans-serif;
+font-size: 20px;
+}
+#p_Planeta_esferas{
+background-color: #6b0dc9;
+color : white;
+font-family: 'Lato', sans-serif;
+font-size: 20px;
+}
+#p_Plot_frezzaperde{
+background-color: #6b0dc9;
+color : white;
+font-family: 'Lato', sans-serif;
+font-size: 20px;
+}
+
+/*.conteiner : Para fazer as linhas divisorias das caixas */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-items: center;
+}
+
+
+.box {
+background-color: green;
+width: 500px;
+height: 500px;
+margin: 25px;
+}
+
+
+.box :nth-child(3) {
+  grid-column: 2;
+  grid-row: 1;
+}
+.box:hover{
+ transform : scale(1.05);
+}
+
+.element_list{
+border : 5px;
+
+padding: 5px;
+text-decoration: none;
+  margin: 5px;
+}
+
+nav li {
+  display: inline;
+  background-color: #c44ccd;
+  border: 5px;
+  
+
+}
+
+.links{
+  width: 400px;
+  height: 50px;
+  border-radius: 2000px;
+  border: solid 10px #000000;
+  text-align:center;
+  margin-left: 400px;
+  background-color: #d31fe0;
+
+  
+}
+#links {
+margin: 15px;
+}
